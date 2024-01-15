@@ -1,3 +1,3 @@
 1. Hi
 2. [[Home]]
-> [[Second Page]]
+2.1. [[Second Page]]
