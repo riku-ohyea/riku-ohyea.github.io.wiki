@@ -1,4 +1,4 @@
-# Voltin Internal Documents
+# [[Voltin Internal Documents - Home]]
 ## Assembly Documents
 - [[Pole Mount Assembly]]
 - [[AutoBAT Assembly]]
