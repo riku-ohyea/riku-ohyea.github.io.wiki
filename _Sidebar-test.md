@@ -1,8 +1,8 @@
 <ul>
   <li>Top level page
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>[[Home]]</li>
+      <li>[[Second Page]]</li>
     </ul>
 </li>
 </ul>
